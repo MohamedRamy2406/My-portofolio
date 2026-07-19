@@ -1,0 +1,928 @@
+/* ===== RESET & BASE ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html,
+body {
+    width: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: 'IBM Plex Mono', monospace;
+    margin: 0;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+.container,
+.container-fluid,
+.row {
+    max-width: 100%;
+}
+
+/* ===== NAVBAR ===== */
+.navbar {
+    background: #1B1B1B;
+    border-bottom-right-radius: 8px;
+    border-bottom-left-radius: 8px;
+    max-width: 1110px;
+    width: 90%;
+    min-height: 70px;
+    position: fixed;
+    z-index: 2000;
+    left: 50%;
+    transform: translateX(-50%);
+    top: 0;
+    padding: 0 20px;
+}
+
+.navbar-toggler {
+    border-color: rgba(255, 255, 255, 0.3);
+    padding: 6px 10px;
+}
+
+.navbar-toggler:focus {
+    box-shadow: none;
+}
+
+.navbar-toggler-icon {
+    background-image: url("data:image/svg+xml,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3e%3cpath stroke='rgba(255, 255, 255, 0.8)' stroke-linecap='round' stroke-miterlimit='10' stroke-width='2' d='M4 7h22M4 15h22M4 23h22'/%3e%3c/svg%3e");
+}
+
+.nav-link {
+    color: #9C9C9C !important;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 14px;
+    padding: 24px 0 !important;
+    margin-right: 35px;
+    transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+    color: #ffffff !important;
+}
+
+.linkedin-icon {
+    color: #9C9C9C;
+    font-size: 22px;
+    transition: color 0.3s;
+    flex-shrink: 0;
+}
+
+.linkedin-icon:hover {
+    color: #ffffff;
+}
+
+/* ===== HERO ===== */
+#hero {
+    background-color: #080808;
+    padding: 140px 0 80px 0;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+}
+
+.header-text {
+    max-width: 538px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.heading-group {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.name {
+    color: #FFFFFF;
+    font-family: "Raleway", sans-serif;
+    font-weight: 800;
+    font-size: 44px;
+    line-height: 100%;
+    max-width: 426px;
+}
+
+.intro {
+    font-family: "IBM Plex Mono", monospace;
+    color: #9C9C9C;
+    max-width: 492px;
+    font-size: 14px;
+    line-height: 24px;
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+
+.hero-btn {
+    background-color: #3F8E00;
+    border: 1px solid #62BA1B;
+    border-radius: 4px;
+    padding: 21px 64px;
+    gap: 10px;
+    box-shadow: 0 0 30px rgba(63, 142, 0, 0.50);
+    color: #FFFFFF;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 700;
+    font-size: 16px;
+    line-height: 100%;
+    white-space: nowrap;
+    transition: filter 0.3s;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-btn:hover {
+    filter: brightness(1.15);
+}
+
+.profile-container {
+    width: 340px;
+    height: 340px;
+    overflow: hidden;
+    border-radius: 50%;
+    margin: 0 auto;
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    position: static;
+}
+
+/* ===== WORKED WITH ===== */
+.worked-with {
+    margin-top: 80px;
+    padding: 0 15px;
+}
+
+.worked-title {
+    color: white;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 14px;
+    margin-bottom: 20px;
+    font-weight: 400;
+}
+
+.company-card {
+    height: 60px;
+    border: 1px solid #2b2b2b;
+    border-radius: 6px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 0 10px;
+}
+
+.company-card img {
+    max-width: 100px;
+    max-height: 30px;
+    opacity: .6;
+}
+
+/* ===== CASE STUDIES ===== */
+#case-studies {
+    background: white;
+    padding: 100px 0;
+}
+
+.section-title {
+    max-width: 600px;
+    margin: 0 auto 80px;
+    padding: 0 15px;
+}
+
+.section-title h2 {
+    font-size: 42px;
+    font-family: "Raleway", sans-serif;
+    color: #080808;
+    font-weight: 800;
+    margin-bottom: 20px;
+}
+
+.section-title p {
+    color: #9C9C9C;
+    line-height: 24px;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 14px;
+}
+
+.tag {
+    display: inline-block;
+    padding: 5px 12px;
+    border-radius: 20px;
+    font-size: 14px;
+    margin-bottom: 20px;
+    font-weight: 700;
+}
+
+.fintech {
+    background: #FFF6E9;
+    font-family: "IBM Plex Mono", monospace;
+    color: #FFA217;
+}
+
+.edtech {
+    background: #D0E6FF;
+    color: #000AFF;
+    font-family: "IBM Plex Mono", monospace;
+}
+
+.pharma {
+    background: #E0FFF8;
+    color: #2AB090;
+    font-family: "IBM Plex Mono", monospace;
+}
+
+.work-name {
+    font-family: "Raleway", sans-serif;
+    font-weight: 800;
+    font-size: 30px;
+}
+
+.work-text {
+    color: #9C9C9C;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 14px;
+    line-height: 24px;
+    max-width: 421px;
+}
+
+.fintech-btn,
+.edtech-btn,
+.pharma-btn {
+    border-radius: 4px;
+    padding: 12px 30px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 700;
+    font-size: 14px;
+    color: white;
+    border: none;
+    transition: filter 0.3s;
+}
+
+.fintech-btn {
+    background: #FFA217;
+}
+
+.edtech-btn {
+    background: #000AFF;
+}
+
+.pharma-btn {
+    background: #2AB090;
+}
+
+.fintech-btn:hover,
+.edtech-btn:hover,
+.pharma-btn:hover {
+    filter: brightness(1.1);
+}
+
+.project-img {
+    width: 100%;
+    border-radius: 6px;
+}
+
+.case-study {
+    margin-bottom: 100px;
+}
+
+/* ===== TESTIMONIALS ===== */
+#testimonials {
+    background: #080808;
+    padding: 100px 0;
+}
+
+.testimonial-title {
+    max-width: 570px;
+    margin: 0 auto 70px;
+    padding: 0 15px;
+}
+
+.testimonial-title h2 {
+    font-family: "Raleway", sans-serif;
+    font-size: 34px;
+    font-weight: 800;
+    color: white;
+    margin-bottom: 20px;
+}
+
+.testimonial-title p {
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 14px;
+    line-height: 24px;
+    color: #9C9C9C;
+    font-weight: 400;
+}
+
+.testimonial-card {
+    position: relative;
+    background: #080808;
+    border-radius: 6px;
+    padding: 30px;
+    height: 100%;
+}
+
+.testimonial-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    padding: 1px;
+    border-radius: inherit;
+    background: linear-gradient(90deg, #484848, rgba(27, 27, 27, 0));
+    -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+    -webkit-mask-composite: xor;
+    mask-composite: exclude;
+    pointer-events: none;
+}
+
+.testimonial-card p {
+    color: #9C9C9C;
+    font-family: "IBM Plex Mono", monospace;
+    line-height: 28px;
+    margin-bottom: 30px;
+    font-size: 14px;
+}
+
+.client {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.client img {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.client h5 {
+    color: white;
+    font-family: "Raleway", sans-serif;
+    font-size: 20px;
+    font-weight: 700;
+    margin: 0;
+}
+
+/* ===== RECENT WORK ===== */
+#recent-work {
+    background: white;
+    padding: 100px 0;
+}
+
+.recent-title {
+    max-width: 570px;
+    margin: 0 auto 80px;
+    padding: 0 15px;
+}
+
+.recent-title h2 {
+    font-family: "Raleway", sans-serif;
+    font-size: 42px;
+    font-weight: 700;
+    color: #080808;
+    margin-bottom: 20px;
+}
+
+.recent-title p {
+    font-family: "IBM Plex Mono", monospace;
+    color: #9C9C9C;
+    line-height: 24px;
+    font-size: 14px;
+}
+
+.work-image {
+    width: 100%;
+    border-radius: 12px;
+    margin-bottom: 25px;
+}
+
+.work-card h3 {
+    font-family: "Raleway", sans-serif;
+    font-size: 30px;
+    font-weight: 700;
+    color: #080808;
+    margin-bottom: 20px;
+}
+
+.work-card p {
+    font-family: "IBM Plex Mono", monospace;
+    color: #9C9C9C;
+    line-height: 28px;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.recent-btn {
+    background: #3F8E00;
+    color: white;
+    border-radius: 4px;
+    padding: 12px 30px;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 700;
+    box-shadow: 0 0 20px rgba(63, 142, 0, .35);
+    border: none;
+    transition: background 0.3s;
+    font-size: 14px;
+}
+
+.recent-btn:hover {
+    background: #4DAA00;
+    color: white;
+}
+
+.recent-work-wrapper {
+    position: relative;
+    padding: 0 15px;
+}
+
+.work-arrow {
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    border: 1px solid #D9D9D9;
+    border-radius: 50%;
+    background: white;
+    color: #9C9C9C;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    cursor: pointer;
+    transition: all 0.3s;
+}
+
+.work-arrow:hover {
+    background: #f0f0f0;
+}
+
+.left-arrow {
+    left: -70px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+.right-arrow {
+    right: -70px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+
+/* ===== CONTACT ===== */
+#contact {
+    background: #080808;
+    padding: 100px 0;
+}
+
+.contact-title {
+    max-width: 570px;
+    margin: 0 auto 60px;
+    padding: 0 15px;
+}
+
+.contact-title h2 {
+    color: white;
+    font-family: "Raleway", sans-serif;
+    font-size: 42px;
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.contact-title p {
+    color: #9C9C9C;
+    font-family: "IBM Plex Mono", monospace;
+    line-height: 24px;
+    font-size: 14px;
+}
+
+.contact-form {
+    max-width: 400px;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.contact-form label {
+    color: white;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 14px;
+    margin-bottom: 8px;
+    display: block;
+}
+
+.contact-form .form-control {
+    background: white;
+    border: none;
+    border-radius: 4px;
+    height: 45px;
+    font-family: "IBM Plex Mono", monospace;
+    font-size: 14px;
+    color: #757575;
+}
+
+.contact-form textarea.form-control {
+    height: 140px;
+    resize: vertical;
+}
+
+.submit-btn {
+    width: 100%;
+    background: #3F8E00;
+    border: 1px solid #62BA1B;
+    color: white;
+    font-family: "IBM Plex Mono", monospace;
+    font-weight: 700;
+    padding: 14px;
+    border-radius: 4px;
+    box-shadow: 0 0 25px rgba(63, 142, 0, .4);
+    transition: filter 0.3s;
+    font-size: 16px;
+}
+
+.submit-btn:hover {
+    filter: brightness(1.1);
+}
+
+footer {
+    background: #1B1B1B;
+    padding: 25px 0;
+    text-align: center;
+}
+
+/* ============================================================
+   MOBILE RESPONSIVE FIXES
+   ============================================================ */
+
+/* ===== NAVBAR MOBILE ===== */
+@media (max-width: 991px) {
+    .navbar {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        transform: none;
+        width: 100%;
+        max-width: 100%;
+        border-radius: 0;
+        padding: 10px 15px;
+        z-index: 2000;
+    }
+
+    .navbar-collapse {
+        background: #1B1B1B;
+        padding: 15px;
+        border-radius: 0 0 12px 12px;
+        margin-top: 10px;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        z-index: 9999;
+    }
+
+    .navbar-nav {
+        gap: 5px;
+        width: 100%;
+    }
+
+    .nav-link {
+        margin-right: 0 !important;
+        padding: 12px 10px !important;
+        font-size: 15px;
+        text-align: center;
+        border-radius: 4px;
+    }
+
+    .nav-link:hover {
+        background: rgba(255, 255, 255, 0.05);
+    }
+
+    .linkedin-icon {
+        margin-left: auto;
+        font-size: 22px;
+    }
+}
+
+/* ===== HERO MOBILE ===== */
+@media (max-width: 991px) {
+    #hero {
+        padding-top: 100px;
+        padding-bottom: 50px;
+        min-height: auto;
+    }
+
+    #hero .row {
+        flex-direction: column-reverse;
+        text-align: center;
+        gap: 30px;
+    }
+
+    .header-text {
+        max-width: 100%;
+        margin: 0 auto;
+        padding: 0 20px;
+        text-align: center;
+    }
+
+    .heading-group {
+        align-items: center;
+    }
+
+    .name {
+        font-size: 34px;
+        line-height: 1.1;
+        max-width: 100%;
+        text-align: center;
+    }
+
+    .intro {
+        max-width: 100%;
+        margin: 20px auto 30px;
+        text-align: center;
+        line-height: 1.7;
+        font-size: 14px;
+    }
+
+    .hero-btn {
+        display: inline-flex;
+        justify-content: center;
+        align-items: center;
+        width: 100%;
+        max-width: 320px;
+        margin: 0 auto;
+        padding: 16px 24px;
+        font-size: 15px;
+        white-space: normal;
+    }
+
+    .profile-container {
+        width: 260px;
+        height: 260px;
+        margin: 0 auto;
+    }
+
+    .profile-img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        position: static;
+    }
+}
+
+/* ===== WORKED WITH MOBILE ===== */
+@media (max-width: 768px) {
+    .worked-with .row {
+        justify-content: center;
+        gap: 10px;
+    }
+
+    .worked-with .col {
+        flex: 0 0 45%;
+        max-width: 45%;
+    }
+
+    .company-card {
+        height: 55px;
+    }
+
+    .worked-title {
+        text-align: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .worked-with .col {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+/* ===== CASE STUDIES MOBILE ===== */
+@media (max-width: 991px) {
+    .case-study {
+        text-align: center;
+    }
+
+    .case-study .col-lg-6 {
+        margin-bottom: 25px;
+    }
+
+    .work-text {
+        max-width: 100%;
+        margin: 0 auto 20px;
+    }
+
+    .fintech-btn,
+    .edtech-btn,
+    .pharma-btn {
+        width: 100%;
+        max-width: 280px;
+    }
+
+    .section-title h2 {
+        font-size: 34px;
+    }
+}
+
+@media (max-width: 576px) {
+    .section-title h2 {
+        font-size: 28px;
+    }
+
+    .work-name {
+        font-size: 24px;
+    }
+
+    .fintech-btn,
+    .edtech-btn,
+    .pharma-btn {
+        max-width: 100%;
+        padding: 10px 20px;
+        font-size: 13px;
+    }
+}
+
+/* ===== TESTIMONIALS MOBILE ===== */
+@media (max-width: 768px) {
+    .testimonial-card {
+        padding: 20px;
+    }
+
+    .client {
+        justify-content: center;
+    }
+
+    .testimonial-title h2 {
+        font-size: 28px;
+    }
+}
+
+@media (max-width: 576px) {
+    .testimonial-title h2 {
+        font-size: 24px;
+    }
+
+    .testimonial-card p {
+        font-size: 13px;
+        line-height: 24px;
+    }
+
+    .client h5 {
+        font-size: 17px;
+    }
+
+    .client img {
+        width: 40px;
+        height: 40px;
+    }
+}
+
+/* ===== RECENT WORK MOBILE ===== */
+@media (max-width: 1200px) {
+    .left-arrow,
+    .right-arrow {
+        display: none;
+    }
+}
+
+@media (max-width: 768px) {
+    .recent-work-wrapper {
+        padding: 0;
+    }
+
+    .work-card {
+        text-align: center;
+    }
+
+    .recent-btn {
+        width: 100%;
+        max-width: 280px;
+        padding: 10px 25px;
+        font-size: 13px;
+    }
+
+    .recent-title h2 {
+        font-size: 32px;
+    }
+
+    .work-card h3 {
+        font-size: 24px;
+    }
+}
+
+@media (max-width: 576px) {
+    .recent-title h2 {
+        font-size: 26px;
+    }
+
+    .work-card h3 {
+        font-size: 20px;
+    }
+
+    .work-card p {
+        font-size: 13px;
+        line-height: 24px;
+    }
+
+    .recent-btn {
+        max-width: 100%;
+        padding: 10px 20px;
+        font-size: 12px;
+    }
+}
+
+/* ===== CONTACT MOBILE ===== */
+@media (max-width: 768px) {
+    #contact {
+        padding: 60px 0;
+    }
+
+    .contact-title h2 {
+        font-size: 32px;
+    }
+
+    .contact-title {
+        margin: 0 auto 40px;
+    }
+}
+
+@media (max-width: 576px) {
+    .contact-title h2 {
+        font-size: 26px;
+    }
+
+    .contact-title p {
+        font-size: 13px;
+        line-height: 22px;
+    }
+
+    .contact-form {
+        padding: 0 15px;
+    }
+
+    .contact-form label {
+        font-size: 13px;
+    }
+
+    .contact-form .form-control {
+        font-size: 13px;
+        height: 40px;
+    }
+
+    .submit-btn {
+        padding: 12px;
+        font-size: 14px;
+    }
+}
+
+/* ===== SMALL SCREEN FINE TUNING ===== */
+@media (max-width: 576px) {
+    .name {
+        font-size: 28px;
+    }
+
+    .intro {
+        font-size: 13px;
+        line-height: 1.6;
+    }
+
+    .profile-container {
+        width: 210px;
+        height: 210px;
+    }
+
+    .hero-btn {
+        max-width: 100%;
+        font-size: 14px;
+        padding: 14px 20px;
+    }
+
+    #hero {
+        padding-top: 80px;
+        padding-bottom: 40px;
+    }
+
+    #case-studies,
+    #testimonials,
+    #recent-work {
+        padding: 50px 0;
+    }
+
+    .section-title {
+        margin: 0 auto 40px;
+    }
+
+    .case-study {
+        margin-bottom: 50px;
+    }
+}
